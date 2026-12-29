@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.venv/
+build/
+dist/
+# Local weights, caches and fitted models
+checkpoints/
+weights/
+.cache/
+.tabpfn/
+.tabpfn_models/
+models--*/
+*.ckpt
+*.ckpt.*
+*.safetensors
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+# Local authentication and settings
+.env
+.env.*
+auth_token
+stored_tokens
+token
+.netrc

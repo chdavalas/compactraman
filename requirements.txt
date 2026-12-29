@@ -1,0 +1,10 @@
+# Versions used by the source experiments, with Python 3.11 and CUDA.
+numpy==2.3.5
+scipy==1.16.3
+pandas==2.3.3
+scikit-learn==1.7.2
+torch==2.11.0
+tabpfn==8.0.3
+tabpfn-extensions==0.4.2
+tabicl==2.2.0
+raman-data==1.6.2

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+type: software
+title: CompactRaman
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/chdavalas/compactraman"
+message: >-
+  Please cite the CompactRaman paper and credit the projection, scikit-learn
+  and backbone you used. See references.bib for the corresponding publications.
+authors:
+  - family-names: Davalas
+    given-names: Charalampos
+    orcid: "https://orcid.org/0000-0003-4445-4314"
+preferred-citation:
+  type: article
+  title: "CompactRaman: Efficient and Accurate Raman Prediction with Tabular Foundation Models"
+  authors:
+    - family-names: Davalas
+      given-names: Charalampos
+      orcid: "https://orcid.org/0000-0003-4445-4314"
+    - family-names: Levantinos
+      given-names: Georgios
+    - family-names: Dimitriou
+      given-names: Anastasios
+      orcid: "https://orcid.org/0000-0002-1166-0800"
+    - family-names: Papanikolaou
+      given-names: Nikolaos
+      orcid: "https://orcid.org/0000-0002-4288-6132"
+    - family-names: Papadopoulos
+      given-names: Georgios Th.
+      orcid: "https://orcid.org/0000-0003-1686-421X"
+    - family-names: Michail
+      given-names: Dimitrios
+      orcid: "https://orcid.org/0000-0002-5316-6704"
+  journal: "arXiv preprint arXiv:2612.42847v1"
+  year: 2026
+  month: 12
+  url: "https://arxiv.org/abs/2612.42847v1"

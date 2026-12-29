@@ -1,0 +1,8 @@
+include requirements.txt
+include CITATION.cff references.bib THIRD_PARTY_NOTICES.md
+recursive-include licenses *.txt
+include docs/model-access.md
+recursive-include examples *.py
+recursive-include tests *.py
+global-exclude *.ckpt *.ckpt.* *.pt *.pth *.safetensors *.pkl *.pickle *.joblib
+global-exclude .env .env.* auth_token stored_tokens token .netrc

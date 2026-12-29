@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compactraman"
+version = "0.1.0"
+description = "Raman classification and regression with PCA or PLS and frozen tabular foundation models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "licenses/*.txt"]
+authors = [{name = "Charalampos Davalas"}]
+keywords = ["Raman", "spectroscopy", "scikit-learn", "TabPFN", "chemometrics"]
+dependencies = [
+    "numpy>=1.23.5",
+    "scikit-learn==1.7.2",
+    "torch>=2.5",
+    "huggingface-hub>=0.23.0",
+    "tabpfn==8.0.3",
+    "tabpfn-extensions==0.4.2",
+]
+
+[project.optional-dependencies]
+tabicl = ["tabicl==2.2.0"]
+all = ["tabicl==2.2.0"]
+test = ["pytest>=8"]
+
+[project.scripts]
+compactraman-weights = "compactraman.checkpoints:main"
+
+[project.urls]
+Repository = "https://github.com/chdavalas/compactraman"
+Paper = "https://arxiv.org/abs/2612.42847v1"
+Documentation = "https://github.com/chdavalas/compactraman/blob/main/docs/model-access.md"
+"Third-party notices" = "https://github.com/chdavalas/compactraman/blob/main/THIRD_PARTY_NOTICES.md"
+"Citations" = "https://github.com/chdavalas/compactraman/blob/main/references.bib"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.data-files]
+"share/compactraman" = ["CITATION.cff", "references.bib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["compactraman"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
